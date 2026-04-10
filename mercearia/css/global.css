@@ -1,0 +1,68 @@
+:root {
+    --laranja:   #FF6B35; /* variavel laranja declarada */
+    --verde:     #2E933C;
+    --vermelho:  #D64933;
+    --amarelo:   #F0C808;
+    --branco:    #ffffff;
+    --fundo:     #F4F6F9;
+    --borda:     #DEE2E6;
+    --texto:     #2D2D2D;
+    --cinza:     #6C757D;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-size: 16px;
+    background-color: var(--fundo);
+    color: var(--texto);
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.topo {
+    background-color: #2D2D2D;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 20px;
+    height: 5vh;
+    align-items: center;
+    top: 0;
+    z-index: 100;
+    position: sticky;
+}
+
+.topo-logo {
+    color: var(--laranja);
+    font-size: 1.1rem;
+}
+
+.navegacao {
+    display: flex;
+    gap: 4px;
+}
+
+.nav-link {
+    text-decoration: none;
+    color: white;
+    font-size: 0.9rem;
+    transition: background 0.2s, color 0.2s;
+    border-radius: 6px;
+    padding: 8px 14px;
+}
+
+.ativo {
+    background-color: var(--laranja);
+    color: black;
+}
+
+.nav-link:hover {
+    background-color: var(--cinza);
+    color: white;
+}
